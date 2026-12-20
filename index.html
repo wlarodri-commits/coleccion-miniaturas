@@ -25,6 +25,7 @@
   *{box-sizing:border-box}
   html{scroll-padding-top:env(safe-area-inset-top,0px);}
   body{ min-height:100%; margin:0; background:var(--bg); color:var(--text); font-family:Georgia, 'Times New Roman', serif; }
+  body{ padding-bottom:44; }
   body::before{ content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); background:var(--bg); z-index:21; }
 
   /* Barra fija: título + buscador + botones de filtro */
@@ -80,7 +81,7 @@
   .variedad{margin:2px 0 0; font-size:.85rem; font-weight:bold; color:var(--text); line-height:1.2;}
   .origen{display:block; margin-top:4px; color:var(--muted); font-size:.78rem;}
   .empty{ text-align:center; color:var(--muted); padding:40px 20px; display:none; }
-  footer{ text-align:center; color:var(--muted); font-size:.75rem; padding:20px; }
+  footer{ position:fixed; left:0; right:0; bottom:0; z-index:19; text-align:center; color:var(--muted); font-size:.75rem; padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px)); background:var(--bg); border-top:2px solid var(--wood); }
 
   .card{ cursor:pointer; }
 
